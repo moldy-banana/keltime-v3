@@ -33,7 +33,7 @@ h3 {
     margin-top: 0.6em;
 }
 
-p {
+p, li {
     font-family: monospace;
     font-size: 1.08em;
     margin: 0.2em 0;
