@@ -57,6 +57,10 @@ ul {
   transform: scale(110%) rotate(4deg);
 
 }
+img[src*="#center"] {
+    display: block;
+    margin: 0.2em auto;
+}
 #aiyou:hover {
     transform: scale(140%) rotate(-2deg);
 
