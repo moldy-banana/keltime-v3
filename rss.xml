@@ -5,13 +5,23 @@
         <link>https://keltime.nekoweb.org</link>
 
         <item>
+            <title>the 7 o'clock news</title>
+            <description>
+             sleep in heavenly peace.
+            </description>
+            <link>https://keltime.nekoweb.org/diary</link>
+            <guid>post-44</guid>
+            <pubDate>Fri, 25 Dec 2026 11:50:00 EST</pubDate>
+          </item>
+
+        <item>
             <title>anything</title>
             <description>
              dragon in the new warm mountain, didn't you believe in me?
             </description>
             <link>https://keltime.nekoweb.org/diary</link>
             <guid>post-43</guid>
-            <pubDate>Wed, 16 Dec 2026 0:01:00 EST</pubDate>
+            <pubDate>Wed, 16 Dec 2026 00:01:00 EST</pubDate>
           </item>
 
         <item>
@@ -21,7 +31,7 @@
             </description>
             <link>https://keltime.nekoweb.org/diary</link>
             <guid>post-42</guid>
-            <pubDate>Fri, 11 Dec 2026 0:48:00 EST</pubDate>
+            <pubDate>Fri, 11 Dec 2026 00:48:00 EST</pubDate>
           </item>
 
         <item>
